@@ -1,0 +1,33 @@
+mplement Spring Testing and Mocking – Exercise 4 in my currently opened Student Management System project.
+
+Exercise 1: JUnit Testing
+
+Write JUnit test cases for the existing StudentService class.
+
+Exercise 2: Test the following scenarios
+
+Student creation.
+
+Student retrieval.
+
+Student not found.
+
+Student deletion.
+
+Exercise 3: Mockito
+
+Use:
+
+@Mock
+
+@InjectMocks
+
+when()
+
+thenReturn()
+
+verify()
+
+Exercise 4: Integration Testing
+
+Write integration tests for REST endpoints using MockMvc.
