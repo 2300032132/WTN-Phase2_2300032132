@@ -1,0 +1,8 @@
+package com.student.student_management.exception;
+
+public class DuplicateStudentException extends RuntimeException {
+
+    public DuplicateStudentException(String message) {
+        super(message);
+    }
+}
